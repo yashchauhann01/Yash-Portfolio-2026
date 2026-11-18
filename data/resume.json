@@ -1,0 +1,227 @@
+{
+  "personal": {
+    "name": "Yash Chauhan",
+    "location": "Ghaziabad, Uttar Pradesh",
+    "headline": "B.Tech CSE (Data Science) Student & Full Stack Developer",
+    "subheadline": "Building scalable full stack web applications, robust backends, and data-driven systems.",
+    "bio": [
+      "B.Tech Computer Science and Engineering (Data Science) student at ABES Engineering College with hands-on professional experience in full-stack web engineering, distributed microservices, and modern frontend architectures.",
+      "Experienced in architecting production web apps using Spring Boot, React, Next.js, Node.js, and Retool, prioritizing clean code reviews, secure RESTful APIs, and scalable containerization."
+    ],
+    "highlights": [
+      { "label": "Degree", "value": "B.Tech CSE (Data Science)" },
+      { "label": "College", "value": "ABES Engineering College" },
+      { "label": "Hackathons Led", "value": "3 Major Hackathons" },
+      { "label": "Specialization", "value": "Full Stack & ML Systems" }
+    ]
+  },
+  "contact": {
+    "phone": "+91 9599086935",
+    "email": "chauhan19yash@gmail.com",
+    "location": "Ghaziabad, Uttar Pradesh",
+    "linkedin": "https://www.linkedin.com/in/yashchauhann01/",
+    "github": "https://github.com/yashchauhann01",
+    "leetcode": "https://leetcode.com/u/yashchauhann01/",
+    "codechef": "https://www.codechef.com/users/yashchauhann01",
+    "hackerrank": ""
+  },
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": ["C", "Java", "Python"]
+    },
+    {
+      "category": "Frontend Development",
+      "items": ["React.js", "Redux Toolkit", "Retool", "JavaScript (ES6+)", "TypeScript", "Responsive Design"]
+    },
+    {
+      "category": "Backend Development",
+      "items": ["Node.js", "Express.js", "RESTful APIs", "Spring Boot", "Docker"]
+    },
+    {
+      "category": "Database Management",
+      "items": ["MongoDB", "PostgreSQL", "NoSQL Database Design"]
+    },
+    {
+      "category": "Cloud Computing",
+      "items": ["AWS (Amazon Web Services)"]
+    },
+    {
+      "category": "Version Control & Tools",
+      "items": ["Git/GitHub", "Bitbucket", "Postman (API Testing)"]
+    },
+    {
+      "category": "Core CS & Algorithms",
+      "items": ["Data Structures & Algorithms", "Object-Oriented Programming (OOP)"]
+    },
+    {
+      "category": "Soft Skills",
+      "items": ["Leadership", "Communication", "Strategic Thinking"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "role": "Software Engineer Intern",
+      "company": "Venwiz",
+      "location": "Remote",
+      "type": "Remote",
+      "period": "Jan 2026 - Apr [ADD YEAR]",
+      "highlights": [
+        "Developed internal dashboards using Retool, React, and JavaScript, improving data-driven workflows and UI consistency.",
+        "Implemented secure API integrations and optimized queries for large datasets."
+      ],
+      "technologies": ["Retool", "React", "JavaScript", "REST APIs", "SQL"]
+    },
+    {
+      "id": "exp-2",
+      "role": "Full Stack Developer Intern",
+      "company": "Zidio Development",
+      "location": "Hybrid",
+      "type": "Hybrid",
+      "period": "Aug 2025 - Nov 2025",
+      "highlights": [
+        "Engineered and deployed web applications using Spring Boot and MySQL.",
+        "Gained hands-on experience in industry-standard code reviews, version control (Git), and CI/CD practices."
+      ],
+      "technologies": ["Spring Boot", "MySQL", "Java", "Git", "CI/CD"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "AI-Powered Crop Yield Prediction & Optimization Platform",
+      "duration": "In progress",
+      "featured": true,
+      "tagline": "Agricultural intelligence platform integrating Next.js with Python ML prediction microservices.",
+      "technologies": [
+        "Next.js 14",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Context API",
+        "Lucide Icons",
+        "Node.js",
+        "Express",
+        "Python ML Microservice",
+        "REST Services"
+      ],
+      "description": "Architected a production-grade agricultural intelligence platform using Next.js with a modular, reusable UI architecture. Enabled multilingual user onboarding, secure API communication, ML-based crop input analysis, yield prediction, and real-time advisory by integrating a dedicated prediction service."
+    },
+    {
+      "id": "proj-2",
+      "title": "PeerConnect: Video Conferencing App",
+      "duration": "2 months",
+      "featured": true,
+      "tagline": "Real-time multi-user video conferencing platform using WebRTC and Socket.IO.",
+      "technologies": [
+        "WebRTC",
+        "Socket.IO",
+        "Node.js",
+        "Express.js",
+        "JavaScript",
+        "HTML/CSS",
+        "Git & GitHub"
+      ],
+      "description": "Developed a real-time multi-user video conferencing platform using WebRTC for peer-to-peer media streaming and Socket.IO for signaling. Implemented secure HTTPS connections, responsive UI with dynamic video grid layouts, media controls (audio/video toggle), and ensured seamless mobile-desktop compatibility."
+    },
+    {
+      "id": "proj-3",
+      "title": "Ecommerce App",
+      "duration": "4 months",
+      "featured": true,
+      "tagline": "Full-stack containerized microservices e-commerce application.",
+      "technologies": [
+        "React.js",
+        "Spring Boot",
+        "Docker",
+        "Microservices",
+        "REST APIs",
+        "JavaScript (ES6+)",
+        "Git & GitHub"
+      ],
+      "description": "Built a full-stack e-commerce web application using React and Spring Boot, developing secure RESTful APIs for user authentication, product management, and order processing. Dockerized frontend and backend services to enable scalable, consistent, and reliable deployment across environments."
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "ABES Engineering College",
+      "location": "Ghaziabad, Uttar Pradesh",
+      "degree": "B.Tech in CSE (Data Science)",
+      "period": "2023 - expected 2027",
+      "status": "In Progress [CONFIRM GRADUATION YEAR]",
+      "highlights": [
+        "Specialization in Data Science and Machine Learning engineering",
+        "Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Systems"
+      ]
+    },
+    {
+      "id": "edu-2",
+      "institution": "Bal Jyoti Public School",
+      "location": "Ghaziabad, Uttar Pradesh",
+      "degree": "Senior Secondary (PCM)",
+      "period": "2022 - 2023",
+      "score": "76%",
+      "highlights": ["Physics, Chemistry, Mathematics (PCM)"]
+    },
+    {
+      "id": "edu-3",
+      "institution": "Bal Jyoti Public School",
+      "location": "Ghaziabad, Uttar Pradesh",
+      "degree": "High School",
+      "period": "2020 - 2021",
+      "score": "87%",
+      "highlights": ["Foundational secondary education with distinction"]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "Smart India Hackathon",
+      "role": "Co-Leader",
+      "organization": "SIH'25 (ABESEC)",
+      "date": "Dec 2025",
+      "type": "Hackathon"
+    },
+    {
+      "id": "ach-2",
+      "title": "Adobe India Hackathon",
+      "role": "Team Leader",
+      "organization": "Adobe",
+      "date": "Sep 2025",
+      "type": "Hackathon"
+    },
+    {
+      "id": "ach-3",
+      "title": "Solution Challenge Hackathon",
+      "role": "Team Leader",
+      "organization": "Hack2skill",
+      "date": "Jul 2025",
+      "type": "Hackathon"
+    },
+    {
+      "id": "ach-4",
+      "title": "AWS Academy Graduate (Cloud Foundations)",
+      "organization": "Amazon Web Services",
+      "date": "Jul 2025",
+      "type": "Certification"
+    },
+    {
+      "id": "ach-5",
+      "title": "PBEL Equivalent to Virtual Internship (Cybersecurity)",
+      "organization": "IBM",
+      "date": "Jul 2025",
+      "type": "Certification"
+    },
+    {
+      "id": "ach-6",
+      "title": "CodeChef 500 Difficulty Rating Certificate",
+      "organization": "CodeChef",
+      "date": "Jan 2025",
+      "type": "Competitive"
+    }
+  ]
+}
+

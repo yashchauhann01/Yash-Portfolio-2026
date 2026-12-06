@@ -13,10 +13,10 @@ export default function NotFound() {
           <div className="inline-block px-3 py-1 rounded-full text-xs font-mono font-medium bg-accent/10 text-accent border border-accent/20">
             404 — Page Not Found
           </div>
-          <h1 className="text-3xl font-bold tracking-tight text-zinc-100">
+          <h1 className="text-3xl font-bold tracking-tight text-foreground">
             Route does not exist
           </h1>
-          <p className="text-sm text-zinc-400">
+          <p className="text-sm text-muted">
             The page or resource you are attempting to access could not be found.
           </p>
         </div>

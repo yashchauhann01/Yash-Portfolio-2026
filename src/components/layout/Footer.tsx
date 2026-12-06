@@ -24,11 +24,11 @@ export function Footer() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center sm:text-left">
-            <div className="flex items-center justify-center sm:justify-start gap-2 font-mono text-sm font-semibold text-zinc-100">
+            <div className="flex items-center justify-center sm:justify-start gap-2 font-mono text-sm font-semibold text-foreground">
               <span className="w-2 h-2 rounded-full bg-accent" />
               <span>{personal.name}</span>
             </div>
-            <p className="text-xs text-zinc-400 font-light">
+            <p className="text-xs text-muted font-light">
               &copy; {currentYear} {personal.name}. Built with Next.js &amp; Tailwind CSS.
             </p>
           </div>
@@ -40,7 +40,7 @@ export function Footer() {
                 href={contact.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-surface transition-colors"
+                className="p-2 rounded-lg text-muted hover:text-foreground hover:bg-surface transition-colors"
                 aria-label="GitHub Profile"
               >
                 <GithubIcon className="w-4 h-4" />
@@ -51,7 +51,7 @@ export function Footer() {
                 href={contact.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-surface transition-colors"
+                className="p-2 rounded-lg text-muted hover:text-foreground hover:bg-surface transition-colors"
                 aria-label="LinkedIn Profile"
               >
                 <LinkedinIcon className="w-4 h-4" />
@@ -62,7 +62,7 @@ export function Footer() {
                 href={contact.leetcode}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg text-zinc-400 hover:text-amber-500 hover:bg-surface transition-colors"
+                className="p-2 rounded-lg text-muted hover:text-warning hover:bg-surface transition-colors"
                 aria-label="LeetCode Profile"
               >
                 <LeetCodeIcon className="w-4 h-4" />
@@ -73,7 +73,7 @@ export function Footer() {
                 href={contact.codechef}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg text-zinc-400 hover:text-amber-600 hover:bg-surface transition-colors"
+                className="p-2 rounded-lg text-muted hover:text-warning/80 hover:bg-surface transition-colors"
                 aria-label="CodeChef Profile"
               >
                 <CodeChefIcon className="w-4 h-4" />
@@ -84,7 +84,7 @@ export function Footer() {
                 href={contact.hackerrank}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg text-zinc-400 hover:text-emerald-400 hover:bg-surface transition-colors"
+                className="p-2 rounded-lg text-muted hover:text-accent hover:bg-surface transition-colors"
                 aria-label="HackerRank Profile"
               >
                 <HackerRankIcon className="w-4 h-4" />
@@ -94,7 +94,7 @@ export function Footer() {
             <button
               type="button"
               onClick={scrollToTop}
-              className="p-2 rounded-xl bg-surface border border-surface-border text-zinc-400 hover:text-accent hover:border-accent/40 transition-colors ml-2"
+              className="p-2 rounded-xl bg-surface border border-surface-border text-muted hover:text-accent hover:border-accent/40 transition-colors ml-2"
               aria-label="Scroll to top"
             >
               <ArrowUp className="w-4 h-4" />

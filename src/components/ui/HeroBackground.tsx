@@ -25,7 +25,11 @@ export function HeroBackground() {
           repeat: Infinity,
           ease: "easeInOut",
         }}
-        className="absolute top-0 left-1/2 w-[700px] h-[500px] sm:w-[900px] sm:h-[600px] -translate-y-1/3 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.18)_0%,rgba(16,185,129,0.05)_45%,transparent_70%)] blur-3xl rounded-full"
+        style={{
+          background:
+            "radial-gradient(circle at center, rgb(var(--color-accent) / 0.18) 0%, rgb(var(--color-accent) / 0.05) 45%, transparent 70%)",
+        }}
+        className="absolute top-0 left-1/2 w-[700px] h-[500px] sm:w-[900px] sm:h-[600px] -translate-y-1/3 blur-3xl rounded-full"
       />
 
       {/* 2. Secondary subtle ambient glow on the right (complementing the code card) */}
@@ -44,12 +48,16 @@ export function HeroBackground() {
           ease: "easeInOut",
           delay: 1,
         }}
-        className="absolute top-1/3 right-[-10%] w-[500px] h-[500px] bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.12)_0%,transparent_65%)] blur-3xl rounded-full"
+        style={{
+          background:
+            "radial-gradient(circle at center, rgb(var(--color-accent) / 0.12) 0%, transparent 65%)",
+        }}
+        className="absolute top-1/3 right-[-10%] w-[500px] h-[500px] blur-3xl rounded-full"
       />
 
       {/* 3. Subtle Technical Grid Pattern with mask fade */}
       <svg
-        className="absolute inset-0 w-full h-full stroke-zinc-800/40 [mask-image:radial-gradient(ellipse_at_center_top,black_30%,transparent_80%)]"
+        className="absolute inset-0 w-full h-full stroke-surface-border/60 [mask-image:radial-gradient(ellipse_at_center_top,black_30%,transparent_80%)]"
         aria-hidden="true"
       >
         <defs>
@@ -87,7 +95,7 @@ export function HeroBackground() {
                 left: pt.left,
                 width: pt.size,
                 height: pt.size,
-                boxShadow: "0 0 8px rgba(16, 185, 129, 0.8)",
+                boxShadow: "0 0 8px rgb(var(--color-accent) / 0.8)",
               }}
               animate={{
                 y: [0, -18, 0],

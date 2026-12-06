@@ -88,12 +88,12 @@ export function ProjectCard({ project, email, onViewDetails }: ProjectCardProps)
       transition={{ type: "spring", stiffness: 300, damping: 20 }}
       className="group relative rounded-2xl bg-surface/90 backdrop-blur-sm border border-surface-border p-5 sm:p-6 flex flex-col justify-between overflow-hidden shadow-sm hover:border-accent/40 hover:shadow-card transition-colors duration-300"
     >
-      {/* Dynamic Cursor-Tracking Emerald Spotlight Glow */}
+      {/* Dynamic Cursor-Tracking Primary Accent Spotlight Glow */}
       <div
         className="pointer-events-none absolute -inset-px transition-opacity duration-300"
         style={{
           opacity: glowPos.opacity,
-          background: `radial-gradient(400px circle at ${glowPos.x}% ${glowPos.y}%, rgba(16, 185, 129, 0.12), transparent 70%)`,
+          background: `radial-gradient(400px circle at ${glowPos.x}% ${glowPos.y}%, rgb(var(--color-accent) / 0.12), transparent 70%)`,
         }}
       />
 
@@ -105,11 +105,11 @@ export function ProjectCard({ project, email, onViewDetails }: ProjectCardProps)
         {/* Title, Tagline & Duration */}
         <div>
           <div className="flex items-start justify-between gap-3 mb-1.5">
-            <h3 className="text-lg sm:text-xl font-bold tracking-tight text-zinc-100 group-hover:text-accent transition-colors leading-snug">
+            <h3 className="text-lg sm:text-xl font-bold tracking-tight text-foreground group-hover:text-accent transition-colors leading-snug">
               {project.title}
             </h3>
             {project.duration && (
-              <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-mono bg-surface-subtle border border-surface-border text-zinc-400 shrink-0 mt-0.5">
+              <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-mono bg-surface-subtle border border-surface-border text-muted shrink-0 mt-0.5">
                 <Clock className="w-3 h-3 text-accent" />
                 <span>{project.duration}</span>
               </div>
@@ -124,7 +124,7 @@ export function ProjectCard({ project, email, onViewDetails }: ProjectCardProps)
         </div>
 
         {/* Description snippet */}
-        <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light line-clamp-3">
+        <p className="text-xs sm:text-sm text-muted leading-relaxed font-light line-clamp-3">
           {project.description}
         </p>
 
@@ -134,7 +134,7 @@ export function ProjectCard({ project, email, onViewDetails }: ProjectCardProps)
             {visibleTech.map((tech) => (
               <span
                 key={tech}
-                className="px-2 py-0.5 rounded text-[11px] font-mono bg-surface-subtle border border-surface-border text-zinc-300 group-hover:border-zinc-700/70 transition-colors"
+                className="px-2 py-0.5 rounded text-[11px] font-mono bg-surface-subtle border border-surface-border text-foreground/85 group-hover:border-surface-border-hover transition-colors"
               >
                 {tech}
               </span>

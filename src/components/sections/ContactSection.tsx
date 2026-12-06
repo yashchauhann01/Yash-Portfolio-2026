@@ -45,15 +45,15 @@ export function ContactSection() {
         {/* Left: Contact Info Cards */}
         <div className="lg:col-span-5 space-y-4">
           {/* Email Card */}
-          <Card className="p-5 flex items-start gap-4 hover:border-zinc-700/80 transition-colors" glow>
+          <Card className="p-5 flex items-start gap-4 hover:border-surface-border-hover transition-colors" glow>
             <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent shrink-0">
               <Mail className="w-5 h-5" />
             </div>
             <div className="space-y-1">
-              <span className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+              <span className="text-xs font-mono uppercase tracking-wider text-muted">
                 Email
               </span>
-              <p className="text-sm sm:text-base font-semibold text-zinc-100">
+              <p className="text-sm sm:text-base font-semibold text-foreground">
                 <a
                   href={`mailto:${contact.email}`}
                   className="hover:text-accent transition-colors break-all"
@@ -65,15 +65,15 @@ export function ContactSection() {
           </Card>
 
           {/* Phone Card */}
-          <Card className="p-5 flex items-start gap-4 hover:border-zinc-700/80 transition-colors" glow>
+          <Card className="p-5 flex items-start gap-4 hover:border-surface-border-hover transition-colors" glow>
             <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent shrink-0">
               <Phone className="w-5 h-5" />
             </div>
             <div className="space-y-1">
-              <span className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+              <span className="text-xs font-mono uppercase tracking-wider text-muted">
                 Phone
               </span>
-              <p className="text-sm sm:text-base font-semibold text-zinc-100">
+              <p className="text-sm sm:text-base font-semibold text-foreground">
                 <a
                   href={`tel:${contact.phone}`}
                   className="hover:text-accent transition-colors"
@@ -85,15 +85,15 @@ export function ContactSection() {
           </Card>
 
           {/* Location Card */}
-          <Card className="p-5 flex items-start gap-4 hover:border-zinc-700/80 transition-colors" glow>
+          <Card className="p-5 flex items-start gap-4 hover:border-surface-border-hover transition-colors" glow>
             <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent shrink-0">
               <MapPin className="w-5 h-5" />
             </div>
             <div className="space-y-1">
-              <span className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+              <span className="text-xs font-mono uppercase tracking-wider text-muted">
                 Location
               </span>
-              <p className="text-sm sm:text-base font-semibold text-zinc-100">
+              <p className="text-sm sm:text-base font-semibold text-foreground">
                 {contact.location}
               </p>
             </div>
@@ -101,7 +101,7 @@ export function ContactSection() {
 
           {/* Social Profiles Direct Links */}
           <div className="p-5 rounded-2xl bg-surface border border-surface-border space-y-3">
-            <span className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+            <span className="text-xs font-mono uppercase tracking-wider text-muted">
               Professional Profiles
             </span>
             <div className="flex flex-col gap-2 pt-1">
@@ -110,13 +110,13 @@ export function ContactSection() {
                   href={contact.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 transition-colors"
+                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 transition-colors"
                 >
                   <div className="flex items-center gap-2.5">
                     <GithubIcon className="w-4 h-4" />
                     <span className="text-sm font-medium">GitHub</span>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-zinc-400" />
+                  <ArrowUpRight className="w-4 h-4 text-muted" />
                 </a>
               )}
               {contact.linkedin && (
@@ -124,13 +124,13 @@ export function ContactSection() {
                   href={contact.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 transition-colors"
+                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 transition-colors"
                 >
                   <div className="flex items-center gap-2.5">
                     <LinkedinIcon className="w-4 h-4" />
                     <span className="text-sm font-medium">LinkedIn</span>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-zinc-400" />
+                  <ArrowUpRight className="w-4 h-4 text-muted" />
                 </a>
               )}
               {contact.leetcode && (
@@ -138,13 +138,13 @@ export function ContactSection() {
                   href={contact.leetcode}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 transition-colors"
+                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 transition-colors"
                 >
                   <div className="flex items-center gap-2.5">
-                    <LeetCodeIcon className="w-4 h-4 text-amber-500" />
+                    <LeetCodeIcon className="w-4 h-4 text-warning" />
                     <span className="text-sm font-medium">LeetCode</span>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-zinc-400" />
+                  <ArrowUpRight className="w-4 h-4 text-muted" />
                 </a>
               )}
               {contact.codechef && (
@@ -152,13 +152,13 @@ export function ContactSection() {
                   href={contact.codechef}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 transition-colors"
+                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 transition-colors"
                 >
                   <div className="flex items-center gap-2.5">
-                    <CodeChefIcon className="w-4 h-4 text-amber-600" />
+                    <CodeChefIcon className="w-4 h-4 text-warning/80" />
                     <span className="text-sm font-medium">CodeChef</span>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-zinc-400" />
+                  <ArrowUpRight className="w-4 h-4 text-muted" />
                 </a>
               )}
               {contact.hackerrank && (
@@ -166,13 +166,13 @@ export function ContactSection() {
                   href={contact.hackerrank}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 transition-colors"
+                  className="flex items-center justify-between p-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 transition-colors"
                 >
                   <div className="flex items-center gap-2.5">
-                    <HackerRankIcon className="w-4 h-4 text-emerald-400" />
+                    <HackerRankIcon className="w-4 h-4 text-accent" />
                     <span className="text-sm font-medium">HackerRank</span>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-zinc-400" />
+                  <ArrowUpRight className="w-4 h-4 text-muted" />
                 </a>
               )}
             </div>
@@ -182,17 +182,17 @@ export function ContactSection() {
         {/* Right: Mailto-powered Direct Form */}
         <div className="lg:col-span-7">
           <Card className="p-6 sm:p-8" glow>
-            <h3 className="text-xl font-bold text-zinc-100 mb-2">
+            <h3 className="text-xl font-bold text-foreground mb-2">
               Send a Direct Message
             </h3>
-            <p className="text-sm text-zinc-400 mb-6">
+            <p className="text-sm text-muted mb-6">
               Submitting opens your default email client with your message pre-filled directly to Yash.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">
+                  <label className="block text-xs font-mono uppercase tracking-wider text-muted mb-2">
                     Your Name
                   </label>
                   <input
@@ -203,12 +203,12 @@ export function ContactSection() {
                       setFormData({ ...formData, name: e.target.value })
                     }
                     placeholder="e.g. Alex Morgan"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-accent transition-colors text-sm"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground placeholder:text-muted/70 focus:outline-none focus:border-accent transition-colors text-sm"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">
+                  <label className="block text-xs font-mono uppercase tracking-wider text-muted mb-2">
                     Your Email
                   </label>
                   <input
@@ -219,13 +219,13 @@ export function ContactSection() {
                       setFormData({ ...formData, email: e.target.value })
                     }
                     placeholder="e.g. alex@example.com"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-accent transition-colors text-sm"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground placeholder:text-muted/70 focus:outline-none focus:border-accent transition-colors text-sm"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">
+                <label className="block text-xs font-mono uppercase tracking-wider text-muted mb-2">
                   Subject
                 </label>
                 <input
@@ -236,12 +236,12 @@ export function ContactSection() {
                     setFormData({ ...formData, subject: e.target.value })
                   }
                   placeholder="e.g. Full Stack Developer Opportunity / Project Collaboration"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-accent transition-colors text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground placeholder:text-muted/70 focus:outline-none focus:border-accent transition-colors text-sm"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">
+                <label className="block text-xs font-mono uppercase tracking-wider text-muted mb-2">
                   Message
                 </label>
                 <textarea
@@ -252,7 +252,7 @@ export function ContactSection() {
                     setFormData({ ...formData, message: e.target.value })
                   }
                   placeholder="Share details about your project, timeline, or open role..."
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-accent transition-colors text-sm resize-none"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-surface-subtle border border-surface-border text-foreground placeholder:text-muted/70 focus:outline-none focus:border-accent transition-colors text-sm resize-none"
                 />
               </div>
 

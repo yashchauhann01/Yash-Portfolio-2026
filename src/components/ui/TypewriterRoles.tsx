@@ -9,6 +9,7 @@ interface TypewriterRolesProps {
   deletingSpeed?: number;
   pauseDuration?: number;
   className?: string;
+  textClassName?: string;
 }
 
 export function TypewriterRoles({
@@ -17,6 +18,7 @@ export function TypewriterRoles({
   deletingSpeed = 40,
   pauseDuration = 2200,
   className = "",
+  textClassName = "",
 }: TypewriterRolesProps) {
   const shouldReduceMotion = useReducedMotion();
   const [roleIndex, setRoleIndex] = useState(0);
@@ -63,7 +65,7 @@ export function TypewriterRoles({
 
   if (shouldReduceMotion) {
     return (
-      <span className={className}>
+      <span className={textClassName || className}>
         {roles[roleIndex]}
       </span>
     );
@@ -71,11 +73,12 @@ export function TypewriterRoles({
 
   return (
     <span className={`inline-flex items-center ${className}`}>
-      <span>{displayedText}</span>
+      <span className={textClassName}>{displayedText}</span>
       <motion.span
         animate={{ opacity: [1, 0, 1] }}
         transition={{ duration: 0.9, repeat: Infinity, ease: "easeInOut" }}
-        className="inline-block w-[3px] h-[1.15em] bg-accent ml-1.5 rounded-sm align-middle shadow-[0_0_8px_rgba(16,185,129,0.7)]"
+        className="inline-block w-[3px] h-[1.15em] bg-accent ml-1.5 rounded-sm align-middle"
+        style={{ boxShadow: "0 0 8px rgb(var(--color-accent) / 0.7)" }}
         aria-hidden="true"
       />
     </span>

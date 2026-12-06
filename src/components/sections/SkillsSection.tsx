@@ -75,7 +75,7 @@ export function SkillsSection() {
                   <div className="w-9 h-9 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent mb-3">
                     <Icon className="w-4 h-4" />
                   </div>
-                  <CardTitle className="text-base font-semibold text-zinc-100">
+                  <CardTitle className="text-base font-semibold text-foreground">
                     {group.category}
                   </CardTitle>
                 </CardHeader>
@@ -101,7 +101,7 @@ export function SkillsSection() {
                                 transition: { duration: 0.15 },
                               }
                         }
-                        className="px-2.5 py-1 rounded-md text-xs font-mono bg-surface-subtle border border-surface-border text-zinc-300 hover:border-accent/40 hover:text-accent hover:bg-accent/5 transition-colors select-none cursor-default"
+                        className="px-2.5 py-1 rounded-md text-xs font-mono bg-surface-subtle border border-surface-border text-foreground/85 hover:border-accent/40 hover:text-accent hover:bg-accent/5 transition-colors select-none cursor-default"
                       >
                         {skill}
                       </motion.span>

@@ -64,12 +64,12 @@ export function AnimatedSection({
               </div>
             )}
             {title && (
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-100">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-foreground">
                 {title}
               </h2>
             )}
             {subtitle && (
-              <p className="mt-2 text-base sm:text-lg text-zinc-400 leading-relaxed font-light">
+              <p className="mt-2 text-base sm:text-lg text-muted leading-relaxed font-light">
                 {subtitle}
               </p>
             )}

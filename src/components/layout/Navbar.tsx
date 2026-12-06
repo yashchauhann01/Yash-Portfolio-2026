@@ -62,29 +62,29 @@ export function Navbar() {
     <header
       className={`sticky top-0 z-40 w-full transition-all duration-300 ${
         scrolled
-          ? "bg-background/90 backdrop-blur-md border-b border-surface-border shadow-lg shadow-black/20"
-          : "bg-background/70 backdrop-blur-sm border-b border-transparent"
+          ? "bg-surface/95 backdrop-blur-md border-b border-surface-border shadow-lg shadow-black/20"
+          : "bg-surface/80 backdrop-blur-sm border-b border-surface-border/40"
       }`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Brand / Logo */}
         <Link
           href="#hero"
-          className="flex items-center gap-2 group font-mono text-sm tracking-tight text-zinc-100 focus:outline-none"
+          className="flex items-center gap-2 group font-mono text-sm tracking-tight text-foreground focus:outline-none"
           onClick={() => setMobileMenuOpen(false)}
         >
           <span className="w-2.5 h-2.5 rounded-full bg-accent group-hover:scale-125 transition-transform" />
           <span className="font-semibold tracking-tight group-hover:text-accent transition-colors">
             {resumeData.personal.name}
           </span>
-          <span className="text-zinc-600">/</span>
-          <span className="text-xs text-zinc-400 hidden sm:inline font-mono">
+          <span className="text-muted/50">/</span>
+          <span className="text-xs text-muted hidden sm:inline font-mono">
             portfolio
           </span>
         </Link>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden md:flex items-center gap-1 bg-surface/50 border border-surface-border/60 rounded-full px-4 py-1.5 backdrop-blur-sm">
+        <nav className="hidden md:flex items-center gap-1 bg-background/60 border border-surface-border rounded-full px-4 py-1.5 backdrop-blur-sm">
           {navItems.map((item) => {
             const sectionId = item.href.replace("#", "");
             const isActive = activeSection === sectionId;
@@ -95,7 +95,7 @@ export function Navbar() {
                 className={`px-3 py-1 text-xs font-medium rounded-full transition-all duration-200 ${
                   isActive
                     ? "bg-accent/15 text-accent font-semibold"
-                    : "text-zinc-400 hover:text-zinc-100 hover:bg-zinc-800/40"
+                    : "text-muted hover:text-foreground hover:bg-surface-hover/60"
                 }`}
               >
                 {item.label}
@@ -140,7 +140,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-xl bg-surface border border-surface-border text-zinc-300 hover:text-zinc-100 focus:outline-none"
+            className="p-2 rounded-xl bg-surface-subtle border border-surface-border text-foreground/85 hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -163,7 +163,7 @@ export function Navbar() {
                   className={`px-3 py-2 text-sm rounded-lg transition-colors ${
                     isActive
                       ? "bg-accent/15 text-accent font-semibold"
-                      : "text-zinc-300 hover:bg-zinc-800/60"
+                      : "text-foreground/85 hover:bg-surface-hover"
                   }`}
                 >
                   {item.label}

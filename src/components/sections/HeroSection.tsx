@@ -69,23 +69,29 @@ export function HeroSection() {
           >
             {/* Status Badge */}
             <motion.div variants={itemVariants}>
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium bg-accent/10 text-accent border border-accent/20 shadow-sm backdrop-blur-sm">
-                <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium bg-availability/10 text-availability border border-availability/20 shadow-sm backdrop-blur-sm">
+                <span className="w-2 h-2 rounded-full bg-availability animate-pulse" />
                 <span>Available for Full-Time &amp; Internship Opportunities</span>
               </div>
             </motion.div>
 
             {/* Prominent Name & Dynamic Cycling Roles */}
             <motion.div variants={itemVariants} className="space-y-2 sm:space-y-3">
-              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-zinc-100 leading-[1.1]">
+              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-foreground leading-[1.1]">
                 {personal.name}
               </h1>
 
               {/* Dynamic Cycling Role Heading */}
-              <div className="text-xl sm:text-2xl lg:text-3xl font-semibold text-zinc-300 flex flex-wrap items-center gap-x-2.5 min-h-[2.25rem]">
-                <span className="text-zinc-400 font-normal">I&apos;m a</span>
-                <span className="text-accent font-semibold drop-shadow-[0_0_12px_rgba(16,185,129,0.35)]">
-                  <TypewriterRoles roles={dynamicRoles} />
+              <div className="text-xl sm:text-2xl lg:text-3xl font-semibold text-foreground/90 flex flex-wrap items-center gap-x-2.5 min-h-[2.25rem]">
+                <span className="text-muted font-normal">I&apos;m a</span>
+                <span
+                  className="font-semibold"
+                  style={{ filter: "drop-shadow(0 0 12px rgb(var(--color-accent) / 0.35))" }}
+                >
+                  <TypewriterRoles
+                    roles={dynamicRoles}
+                    textClassName="bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent"
+                  />
                 </span>
               </div>
             </motion.div>
@@ -93,14 +99,14 @@ export function HeroSection() {
             {/* Subheadline & Location */}
             <motion.p
               variants={itemVariants}
-              className="text-base sm:text-lg text-zinc-400 font-light leading-relaxed max-w-xl"
+              className="text-base sm:text-lg text-muted font-light leading-relaxed max-w-xl"
             >
               {personal.subheadline}
             </motion.p>
 
             <motion.div
               variants={itemVariants}
-              className="flex items-center gap-2 text-xs font-mono text-zinc-400"
+              className="flex items-center gap-2 text-xs font-mono text-muted"
             >
               <MapPin className="w-3.5 h-3.5 text-accent shrink-0" />
               <span>{personal.location}</span>
@@ -115,7 +121,7 @@ export function HeroSection() {
                 href="#projects"
                 variant="primary"
                 size="lg"
-                className="group shadow-accent-sm hover:shadow-accent-md transition-all duration-300"
+                className="group bg-gradient-to-r from-accent to-secondary text-background hover:brightness-110 shadow-accent-sm hover:shadow-accent-md transition-all duration-300"
                 icon={
                   <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                 }
@@ -129,7 +135,7 @@ export function HeroSection() {
                 href="/resume.pdf"
                 download="Yash_Chauhan_Resume.pdf"
                 aria-label="Download Yash Chauhan's Resume as PDF"
-                className="group inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-xl text-base font-medium bg-surface text-zinc-200 border border-surface-border hover:bg-surface-hover hover:border-zinc-700 active:translate-y-[1px] transition-all duration-300 select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 cursor-pointer"
+                className="group inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-xl text-base font-medium bg-surface text-foreground border border-surface-border hover:bg-surface-hover hover:border-surface-border-hover active:translate-y-[1px] transition-all duration-300 select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 cursor-pointer"
               >
                 <Download className="w-4 h-4 text-accent transition-transform duration-300 group-hover:scale-110 shrink-0" />
                 <span>Resume</span>
@@ -139,7 +145,7 @@ export function HeroSection() {
                 href="#contact"
                 variant="secondary"
                 size="lg"
-                className="group hover:border-zinc-700 transition-all duration-300"
+                className="group transition-all duration-300"
                 icon={
                   <Mail className="w-4 h-4 transition-transform duration-300 group-hover:scale-110 text-accent" />
                 }
@@ -153,13 +159,13 @@ export function HeroSection() {
               variants={itemVariants}
               className="pt-6 border-t border-surface-border/70 flex flex-wrap items-center gap-2.5 sm:gap-3"
             >
-              <span className="text-xs font-mono text-zinc-400">Profiles:</span>
+              <span className="text-xs font-mono text-muted">Profiles:</span>
               {contact.github && (
                 <a
                   href={contact.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
                 >
                   <GithubIcon className="w-3.5 h-3.5" />
                   <span>GitHub</span>
@@ -170,7 +176,7 @@ export function HeroSection() {
                   href={contact.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
                 >
                   <LinkedinIcon className="w-3.5 h-3.5" />
                   <span>LinkedIn</span>
@@ -181,9 +187,9 @@ export function HeroSection() {
                   href={contact.leetcode}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
                 >
-                  <LeetCodeIcon className="w-3.5 h-3.5 text-amber-500" />
+                  <LeetCodeIcon className="w-3.5 h-3.5 text-warning" />
                   <span>LeetCode</span>
                 </a>
               )}
@@ -192,9 +198,9 @@ export function HeroSection() {
                   href={contact.codechef}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
                 >
-                  <CodeChefIcon className="w-3.5 h-3.5 text-amber-600" />
+                  <CodeChefIcon className="w-3.5 h-3.5 text-warning/80" />
                   <span>CodeChef</span>
                 </a>
               )}
@@ -203,9 +209,9 @@ export function HeroSection() {
                   href={contact.hackerrank}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-zinc-300 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-mono bg-surface border border-surface-border text-foreground/85 hover:text-accent hover:border-accent/40 hover:-translate-y-0.5 transition-all shadow-sm"
                 >
-                  <HackerRankIcon className="w-3.5 h-3.5 text-emerald-400" />
+                  <HackerRankIcon className="w-3.5 h-3.5 text-accent" />
                   <span>HackerRank</span>
                 </a>
               )}

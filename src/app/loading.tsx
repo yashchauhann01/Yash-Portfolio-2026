@@ -6,7 +6,7 @@ export default function Loading() {
           <div className="absolute inset-0 rounded-full border-2 border-surface-border" />
           <div className="absolute inset-0 rounded-full border-2 border-accent border-t-transparent animate-spin" />
         </div>
-        <p className="text-xs font-mono tracking-widest uppercase text-zinc-400">
+        <p className="text-xs font-mono tracking-widest uppercase text-muted">
           Loading...
         </p>
       </div>

@@ -88,14 +88,14 @@ export function ProjectDetailsModal({
           >
             {/* Header bar */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-surface-border/80 bg-surface-subtle/50">
-              <div className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400">
+              <div className="inline-flex items-center gap-2 text-xs font-mono text-muted">
                 <span className="w-2 h-2 rounded-full bg-accent" />
                 <span>Project Specifications</span>
               </div>
               <button
                 type="button"
                 onClick={onClose}
-                className="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-surface-border/60 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="p-1.5 rounded-lg text-muted hover:text-foreground hover:bg-surface-border/60 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 aria-label="Close dialog"
               >
                 <X className="w-5 h-5" />
@@ -112,12 +112,12 @@ export function ProjectDetailsModal({
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <h3
                     id="project-modal-title"
-                    className="text-2xl font-bold text-zinc-100"
+                    className="text-2xl font-bold text-foreground"
                   >
                     {project.title}
                   </h3>
                   {project.duration && (
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-surface-subtle border border-surface-border text-zinc-300">
+                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-surface-subtle border border-surface-border text-foreground/85">
                       <Clock className="w-3.5 h-3.5 text-accent" />
                       <span>{project.duration}</span>
                     </div>
@@ -133,17 +133,17 @@ export function ProjectDetailsModal({
 
               {/* Full Description from resume */}
               <div className="space-y-2">
-                <h4 className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+                <h4 className="text-xs font-mono uppercase tracking-wider text-muted">
                   Architecture &amp; Overview
                 </h4>
-                <p className="text-sm sm:text-base text-zinc-300 font-light leading-relaxed">
+                <p className="text-sm sm:text-base text-foreground/85 font-light leading-relaxed">
                   {project.description}
                 </p>
               </div>
 
               {/* Technology Stack Grid */}
               <div className="space-y-3 pt-2">
-                <h4 className="text-xs font-mono uppercase tracking-wider text-zinc-400 flex items-center gap-2">
+                <h4 className="text-xs font-mono uppercase tracking-wider text-muted flex items-center gap-2">
                   <Layers className="w-3.5 h-3.5 text-accent" />
                   Verified Technology Stack ({project.technologies.length})
                 </h4>
@@ -151,7 +151,7 @@ export function ProjectDetailsModal({
                   {project.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="px-3 py-1 rounded-lg text-xs font-mono bg-surface-subtle border border-surface-border text-zinc-200"
+                      className="px-3 py-1 rounded-lg text-xs font-mono bg-surface-subtle border border-surface-border text-foreground/90"
                     >
                       {tech}
                     </span>
@@ -162,7 +162,7 @@ export function ProjectDetailsModal({
 
             {/* Modal Actions Footer */}
             <div className="p-5 sm:p-6 bg-surface-subtle/40 border-t border-surface-border flex flex-wrap items-center justify-between gap-3">
-              <span className="text-xs font-mono text-zinc-400">
+              <span className="text-xs font-mono text-muted">
                 Verified with Yash Chauhan&apos;s Engineering Resume
               </span>
 

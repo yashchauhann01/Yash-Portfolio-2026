@@ -20,7 +20,7 @@ export function ExperienceSection() {
             {/* Timeline node */}
             <div className="absolute -left-[31px] sm:-left-[47px] top-1.5 w-4 h-4 rounded-full bg-surface border-2 border-accent group-hover:scale-125 transition-transform" />
 
-            <Card className="p-6 sm:p-8 hover:border-zinc-700/80 transition-colors" glow>
+            <Card className="p-6 sm:p-8 hover:border-surface-border-hover transition-colors" glow>
               <CardHeader className="mb-4">
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-accent/10 text-accent border border-accent/20">
@@ -28,14 +28,14 @@ export function ExperienceSection() {
                     <span>{exp.period}</span>
                   </div>
 
-                  <div className="flex items-center gap-1.5 text-xs font-mono text-zinc-400">
+                  <div className="flex items-center gap-1.5 text-xs font-mono text-muted">
                     <MapPin className="w-3.5 h-3.5 text-accent" />
                     <span>{exp.location}</span>
                   </div>
                 </div>
 
                 <div className="space-y-1">
-                  <CardTitle className="text-xl sm:text-2xl font-bold text-zinc-100">
+                  <CardTitle className="text-xl sm:text-2xl font-bold text-foreground">
                     {exp.role}
                   </CardTitle>
                   <p className="text-base font-semibold text-accent">
@@ -49,7 +49,7 @@ export function ExperienceSection() {
                   {exp.highlights.map((bullet, idx) => (
                     <li
                       key={idx}
-                      className="flex items-start gap-2.5 text-sm sm:text-base text-zinc-300 font-light leading-relaxed"
+                      className="flex items-start gap-2.5 text-sm sm:text-base text-foreground/85 font-light leading-relaxed"
                     >
                       <CheckCircle2 className="w-4 h-4 text-accent shrink-0 mt-1" />
                       <span>{bullet}</span>
@@ -63,7 +63,7 @@ export function ExperienceSection() {
                     {exp.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="px-2.5 py-1 rounded-md text-xs font-mono bg-surface-subtle border border-surface-border text-zinc-400"
+                        className="px-2.5 py-1 rounded-md text-xs font-mono bg-surface-subtle border border-surface-border text-muted"
                       >
                         {tech}
                       </span>

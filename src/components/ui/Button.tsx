@@ -25,13 +25,13 @@ export type ButtonProps =
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-accent text-zinc-950 font-medium hover:bg-accent-hover shadow-accent-sm hover:shadow-accent-md active:translate-y-[1px]",
+    "bg-accent text-background font-medium hover:bg-accent-hover shadow-accent-sm hover:shadow-accent-md active:translate-y-[1px]",
   secondary:
-    "bg-surface text-zinc-200 border border-surface-border hover:bg-surface-hover hover:border-zinc-700 active:translate-y-[1px]",
+    "bg-surface text-foreground border border-surface-border hover:bg-surface-hover hover:border-surface-border-hover active:translate-y-[1px]",
   outline:
     "bg-transparent text-accent border border-accent/40 hover:bg-accent/10 active:translate-y-[1px]",
   ghost:
-    "bg-transparent text-zinc-400 hover:text-zinc-100 hover:bg-zinc-800/40",
+    "bg-transparent text-muted hover:text-foreground hover:bg-surface-hover/60",
 };
 
 const sizeStyles: Record<ButtonSize, string> = {

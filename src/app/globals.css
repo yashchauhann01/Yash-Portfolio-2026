@@ -3,8 +3,31 @@
 @tailwind utilities;
 
 :root {
-  --background: #0a0c10;
-  --foreground: #f4f4f5;
+  /* Core Theme Palette (RGB channels for Tailwind alpha modifier support) */
+  --color-background: 11 11 20;          /* #0B0B14 - Page background */
+  --color-surface: 20 20 31;             /* #14141F - Cards, navbar, code window */
+  --color-surface-subtle: 26 26 42;      /* #1A1A2A - Elevated inner surfaces */
+  --color-surface-hover: 31 31 49;       /* #1F1F31 - Hover surface state */
+  --color-border: 38 38 58;              /* #26263A - Borders */
+  --color-border-hover: 56 56 84;        /* #383854 - Hover border state */
+  --color-accent: 129 140 248;           /* #818CF8 - Primary accent */
+  --color-accent-hover: 165 180 252;     /* #A5B4FC - Primary accent hover */
+  --color-accent-dark: 99 102 241;       /* #6366F1 - Deep accent */
+  --color-secondary: 34 211 238;         /* #22D3EE - Secondary accent */
+  --color-foreground: 244 244 245;       /* #F4F4F5 - Main text */
+  --color-muted: 161 161 170;            /* #A1A1AA - Muted text */
+  --color-availability: 52 211 153;      /* #34D399 - Green availability / LIVE indicator */
+
+  /* Code Window Syntax Highlighting */
+  --color-syntax-keyword: 192 132 252;   /* #C084FC - Keywords */
+  --color-syntax-type: 34 211 238;       /* #22D3EE - Types */
+  --color-syntax-string: 252 211 77;     /* #FCD34D - Strings */
+  --color-syntax-number: 96 165 250;     /* #60A5FA - Numbers */
+
+  /* UI Feedback & Brand Indicators */
+  --color-danger: 248 113 113;           /* #F87171 - Errors & window close dot */
+  --color-warning: 251 191 36;           /* #FBBF24 - Warnings & platform badges */
+
   color-scheme: dark;
 }
 
@@ -13,8 +36,8 @@ html {
 }
 
 body {
-  background-color: var(--background);
-  color: var(--foreground);
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-foreground));
   font-family: var(--font-sans), system-ui, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -22,8 +45,8 @@ body {
 }
 
 ::selection {
-  background: rgba(16, 185, 129, 0.25);
-  color: #34d399;
+  background: rgb(var(--color-accent) / 0.25);
+  color: rgb(var(--color-accent-hover));
 }
 
 /* Custom minimal scrollbar */
@@ -32,15 +55,14 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0a0c10;
+  background: rgb(var(--color-background));
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1f2636;
+  background: rgb(var(--color-border));
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #2a3348;
+  background: rgb(var(--color-border-hover));
 }
-

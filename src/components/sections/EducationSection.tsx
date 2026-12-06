@@ -20,7 +20,7 @@ export function EducationSection() {
           {education.map((item) => (
             <Card
               key={item.id}
-              className="p-6 flex flex-col justify-between hover:border-zinc-700/80 transition-colors"
+              className="p-6 flex flex-col justify-between hover:border-surface-border-hover transition-colors"
               glow
             >
               <div>
@@ -29,13 +29,13 @@ export function EducationSection() {
                     <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent">
                       <GraduationCap className="w-5 h-5" />
                     </div>
-                    <div className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono bg-surface-subtle border border-surface-border text-zinc-400">
+                    <div className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono bg-surface-subtle border border-surface-border text-muted">
                       <Calendar className="w-3 h-3 text-accent" />
                       <span>{item.period}</span>
                     </div>
                   </div>
 
-                  <CardTitle className="text-lg font-bold text-zinc-100">
+                  <CardTitle className="text-lg font-bold text-foreground">
                     {item.degree}
                   </CardTitle>
 
@@ -43,7 +43,7 @@ export function EducationSection() {
                     {item.institution}
                   </p>
 
-                  <div className="flex items-center gap-1.5 text-xs font-mono text-zinc-400 mt-1">
+                  <div className="flex items-center gap-1.5 text-xs font-mono text-muted mt-1">
                     <MapPin className="w-3 h-3 text-accent" />
                     <span>{item.location}</span>
                   </div>
@@ -59,7 +59,7 @@ export function EducationSection() {
                   {item.highlights && item.highlights.length > 0 && (
                     <ul className="space-y-1.5 pt-2">
                       {item.highlights.map((h, i) => (
-                        <li key={i} className="text-xs text-zinc-400 leading-relaxed font-light">
+                        <li key={i} className="text-xs text-muted leading-relaxed font-light">
                           • {h}
                         </li>
                       ))}
@@ -75,7 +75,7 @@ export function EducationSection() {
         <div>
           <div className="mb-6 flex items-center gap-2">
             <Trophy className="w-5 h-5 text-accent" />
-            <h3 className="text-xl font-bold text-zinc-100">
+            <h3 className="text-xl font-bold text-foreground">
               Certifications & Hackathon Honors
             </h3>
           </div>
@@ -84,7 +84,7 @@ export function EducationSection() {
             {achievements.map((ach) => (
               <div
                 key={ach.id}
-                className="p-4 rounded-xl bg-surface border border-surface-border hover:border-zinc-700/80 hover:-translate-y-0.5 transition-all flex items-start gap-3.5"
+                className="p-4 rounded-xl bg-surface border border-surface-border hover:border-surface-border-hover hover:-translate-y-0.5 transition-all flex items-start gap-3.5"
               >
                 <div className="w-9 h-9 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-accent shrink-0 mt-0.5">
                   <Award className="w-4 h-4" />
@@ -94,14 +94,14 @@ export function EducationSection() {
                     <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-surface-subtle text-accent border border-surface-border">
                       {ach.type}
                     </span>
-                    <span className="text-xs font-mono text-zinc-400">
+                    <span className="text-xs font-mono text-muted">
                       {ach.date}
                     </span>
                   </div>
-                  <h4 className="text-sm font-semibold text-zinc-100">
+                  <h4 className="text-sm font-semibold text-foreground">
                     {ach.title}
                   </h4>
-                  <p className="text-xs text-zinc-400 font-light">
+                  <p className="text-xs text-muted font-light">
                     {ach.organization}
                     {ach.role ? ` • ${ach.role}` : ""}
                   </p>
